@@ -1,0 +1,2 @@
+def find_large(a,b,c):
+ return max(a,b,c)
