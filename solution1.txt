@@ -1,0 +1,31 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "558a7ea0",
+   "metadata": {
+    "vscode": {
+     "languageId": "plaintext"
+    }
+   },
+   "outputs": [],
+   "source": [
+    "def find_largest(a,b,c):\n",
+    "  a=largest \n",
+    "  if b>a:\n",
+    "    b=largest\n",
+    "  if c>a:\n",
+    "    c=largest\n",
+    "return largest"
+   ]
+  }
+ ],
+ "metadata": {
+  "language_info": {
+   "name": "python"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
